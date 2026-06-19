@@ -1,16 +1,22 @@
-## Hi there 👋
+# John Kavanagh
 
-<!--
-**johnkavanagh/johnkavanagh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Brighton-based senior software engineer, technical lead and contract/freelance web platform consultant.
 
-Here are some ideas to get you started:
+I help teams with React, Next.js, TypeScript, platform architecture, headless CMS migrations, performance, accessibility, technical SEO and engineering standards.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current focus
+
+- React and Next.js platform architecture
+- TypeScript delivery in mature codebases
+- Contentful, Sanity and headless CMS migration risk
+- Core Web Vitals and performance recovery
+- Accessibility in component systems
+- Technical SEO for JavaScript applications
+- Hands-on technical leadership for contract/freelance engagements
+
+## Links
+
+- [Website](https://johnkavanagh.co.uk/)
+- [Case studies](https://johnkavanagh.co.uk/case-studies/)
+- [Services](https://johnkavanagh.co.uk/services/)
+- [Availability](https://johnkavanagh.co.uk/availability/)
